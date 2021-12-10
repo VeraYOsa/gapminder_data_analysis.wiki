@@ -11,6 +11,7 @@ Things i did with Python:
 R:
 - boxplots
 - density plots
+- weighted plots
 - faceting 
 - stack
 - animated graphs (plotly)
